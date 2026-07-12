@@ -1,100 +1,144 @@
 🛡️ SentryScope
 
-«Professional Security Assessment Tool for Authorized Testing»
+«Professional Security Assessment Toolkit
 
-SentryScope is a modern Python-based security assessment toolkit built for penetration testers, security professionals, and system administrators. It performs comprehensive reconnaissance and security analysis on systems you are explicitly authorized to test.
+Built for security professionals, penetration testers, and system administrators.»
+
+---
+
+🚀 Overview
+
+SentryScope is a modern, modular, and professional security assessment tool written in Python.
+
+It combines passive reconnaissance with safe active discovery to help assess the security posture of systems you are explicitly authorized to test.
+
+Designed with a clean terminal interface, detailed reports, and a modular architecture, SentryScope aims to provide a fast and reliable workflow for security assessments.
 
 ---
 
 ✨ Features
 
-Category| Capabilities
+Module| Description
 🌍 Target Information| IP Address, Reverse DNS, WHOIS, ASN, ISP, Geolocation
-📡 DNS Enumeration| A, AAAA, MX, TXT, NS, CNAME, SOA
-🌐 HTTP Analysis| Headers, Cookies, Redirects, HTTP Methods, Technology Detection
-🔒 SSL/TLS| Certificate Details, Expiration, TLS Versions, Cipher Information
-🚪 Port Scanning| Fast Scan, Full Scan, Service Detection, Version Detection, Optional OS Detection
-🛡️ Security Audit| Security Headers, HSTS, CSP, Clickjacking Protection, Referrer Policy
-⚡ Performance| DNS Time, TLS Handshake, Response Time, Page Size
-📊 Reporting| HTML, JSON, TXT Reports with Security Summary
-📜 History| Stores Previous Scan Results
+📡 DNS Enumeration| A, AAAA, MX, TXT, NS, SOA, CNAME
+🌐 HTTP Analysis| Headers, Cookies, Redirects, Technologies
+🔒 SSL/TLS Analysis| Certificates, TLS Versions, Cipher Suites
+🚪 Port Scanning| Fast Scan, Full Scan, Service Detection
+🛡️ Security Audit| Missing Security Headers & Best Practices
+⚡ Performance| DNS Time, TLS Time, Response Time
+📊 Reports| HTML, JSON & TXT
+📜 History| Previous Scan Log
 
 ---
 
 📂 Project Structure
 
-Directory| Purpose
-"core/"| Scan engine and report generation
-"modules/"| Individual scanning modules
-"utils/"| Helper utilities and validation
-"reports/"| Generated reports
-"tests/"| Unit tests
-"assets/"| Logos and static resources
+SentryScope/
+├── assets/
+├── core/
+├── modules/
+├── reports/
+├── tests/
+├── utils/
+├── config.py
+├── main.py
+├── requirements.txt
+└── README.md
 
 ---
 
 💻 Requirements
 
-Requirement| Version
-Python| 3.11+
-Nmap| Latest Stable
-Operating System| Linux, macOS, Windows
+- Python 3.11+
+- Nmap
+- Linux
+- Windows
+- macOS
 
 ---
 
-🚀 Quick Start
+⚡ Quick Start
 
-git clone https://github.com/yourusername/SentryScope.git
-cd SentryScope
 pip install -r requirements.txt
+
 python main.py
 
 ---
 
-📄 Output Formats
+📊 Report Formats
 
-Format| Supported
+Format| Status
 HTML| ✅
 JSON| ✅
 TXT| ✅
 
 ---
 
-⚖️ Legal Notice
-
-SentryScope is intended exclusively for authorized security assessments.
-
-The project does not include:
-
-Offensive Capability| Included
-Exploitation Modules| ❌
-Payload Generation| ❌
-Privilege Escalation| ❌
-Credential Attacks| ❌
-Evasion Techniques| ❌
-
-Always obtain explicit authorization before scanning any target.
-
----
-
 🛠️ Technology Stack
 
-Technology| Usage
-Python| Core application
-Rich| Terminal interface
-Nmap| Network discovery
-Requests| HTTP communication
-dnspython| DNS analysis
-python-whois| WHOIS lookups
-OpenSSL| SSL/TLS inspection
+- Python
+- Rich
+- Nmap
+- Requests
+- dnspython
+- python-whois
 
 ---
 
-⭐ Current Status
+🎯 Designed For
 
-Feature| Status
+- 🔹 Penetration Testers
+- 🔹 Security Professionals
+- 🔹 System Administrators
+- 🔹 Security Researchers
+- 🔹 Students Learning Cybersecurity
+
+---
+
+⚖️ Legal Notice
+
+«SentryScope is intended exclusively for authorized security assessments.»
+
+The project does not include offensive capabilities.
+
+Capability| Included
+Exploitation Modules| ❌
+Payload Generation| ❌
+Credential Attacks| ❌
+Privilege Escalation| ❌
+Evasion Techniques| ❌
+
+Always obtain explicit authorization before testing any target.
+
+---
+
+⭐ Why SentryScope?
+
+✔ Modern terminal interface
+
+✔ Clean modular architecture
+
+✔ Professional reporting
+
+✔ Lightweight and fast
+
+✔ Easy to maintain
+
+✔ Built with security best practices
+
+✔ Cross-platform
+
+✔ Designed for real-world assessments
+
+---
+
+📈 Project Status
+
+«Current Version: "v1.0.0"»
+
+Component| Status
 Core Engine| ✅ Stable
-Reporting| ✅ Stable
+Reports| ✅ Stable
 CLI Interface| ✅ Stable
 Unit Tests| ✅ Available
 Plugin System| 🚧 Planned
@@ -103,4 +147,16 @@ Automatic Updates| 🚧 Planned
 
 ---
 
-Built for defenders. Designed for professionals. Used with authorization.
+⭐ Star the Project
+
+If you find SentryScope useful, consider giving it a ⭐ on GitHub.
+
+It helps support the project and encourages future development.
+
+---
+
+<div align="center">Built with ❤️ for ethical cybersecurity.
+
+Secure • Analyze • Improve
+
+</div>
